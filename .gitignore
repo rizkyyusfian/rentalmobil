@@ -1,0 +1,36 @@
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+.phpunit.result.cache
+
+# Uploaded media stays local
+/public/frontend/img/ktp/*
+!/public/frontend/img/ktp/.gitignore
+/public/frontend/img/transaksi/*
+!/public/frontend/img/transaksi/.gitignore
+/public/frontend/img/product/*
+!/public/frontend/img/product/demo-alpha-0.svg
+!/public/frontend/img/product/demo-alpha-1.svg
+!/public/frontend/img/product/demo-alpha-2.svg
+!/public/frontend/img/product/demo-beta-0.svg
+!/public/frontend/img/product/demo-beta-1.svg
+!/public/frontend/img/product/demo-beta-2.svg
